@@ -33,7 +33,7 @@
 - **已有好排名的竞品替代长尾**（3–8 名）：inkposter alternative、ionnyk alternative、switchbot ai art frame alternative、inkframe.net alternatives（3.1 名 0 点击）、framextv alternative（5.9 名 0 点击）→ 在 `e-ink-frame-alternatives` 补对应小节和直答。
 - **AI 引用型 / 0 点击**：`frame tv collage app no subscription 2026`（131 曝光，7.4 名，0 点击）、`/en/technology.html`（4.0 名 0 点击）、`/en/solutions.html`（2.9 名 0 点击）→ 页面开头「加粗一句话直答 + 询盘/产品入口」。
 - **不追**：mygica / "explore mygica e-paper photo frames"、"paper-like digital photo frames"（排名 30–40，品牌词/意图不符）。
-- TODO：电子纸标牌 B2B 词（color e ink signage、large colour e ink display 35 曝光 9.1 名）量还小，是否作为第二支柱需用户确认。
+- **第二支柱（2026-12-06 GA4 转化验证确认）**：大尺寸彩色电子纸 B2B 选型与标牌（`large-e-ink-displays-compared`、`large-color-e-ink-display-buying-guide`、`e-ink-digital-signage.html`、`canvas-a1-40-5` / `canvas-a2-28-5` / `canvas-a3-20-2` / `canvas-31-5` / `e6-panel-modules`）为当前核心询盘来源。
 
 ## 内容规范
 - 每篇博客：开头 40–60 字直接回答（Quick verdict）+ 指向对应 Canvas 产品页的 CTA；正文对比表；结尾 FAQ（FAQPage JSON-LD 与可见内容一致）。
@@ -55,7 +55,7 @@
 
 ## 已知问题（2026-11-24 体检）
 - GA4（11-02 ~ 11-23）：936 会话；Organic 493（互动 1 分 10 秒）、Direct 434（互动 12 秒，疑似机器人/内部）、AI Assistant 4、Referral 4；**关键事件 0**，3 周内没有 generate_lead / inquiry_start，只有 14 次 quote_click、/en/contact.html 31 次浏览。
-- TODO：在 GA4 确认 `generate_lead` 已标记为关键事件（事件从未触发过，可能还没出现在列表里）；Direct 流量加内部/机器人过滤。
+- GA4 关键事件（2026-12-06 已完成）：`generate_lead` 已触发 8 次并在 GA4「管理 → 数据显示 → 事件」标星为关键事件；Direct 流量（48%）仍待按办公室 IP 加内部过滤。
 - TODO：`/`（203 曝光）是 JS/meta-refresh 跳 `/en/`，GSC 仍单独计；`/en/contact.html`、`canvas-1-54-module` 平均排名 31。
 - GA4 新版界面不能为"从未触发过"的事件预先建关键事件：`generate_lead` 首次出现在「近期事件」后，要在 管理 → 数据显示 → 事件 里点星号标记（2026-11-24 时只有 purchase）。
 - 2026-11-24 已清理：删除远端 cursor/enable-ga4-a696 和 3 个 agent/footer-*（只留最新的 agent/footer-external-new-tab-2026-07），删除本地已合并分支、prune worktree，旧克隆 `_footer_sites\einksmart.com*` 已移到回收站。本地 `publish-colour-eink-wall`（1 个未推送提交：替换博客卡片图片）待用户看预览后决定。

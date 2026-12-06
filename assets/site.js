@@ -36,6 +36,13 @@
       const select = form.elements.namedItem(field), value = query.get(field);
       if (select && value && Array.from(select.options || []).some((option) => option.value === value)) select.value = value;
     }
+    const prefillNote = form.querySelector("[data-prefill-note]");
+    const modelSelect = form.elements.namedItem("model");
+    if (prefillNote && modelSelect && query.get("model") && modelSelect.value) {
+      const selectedText = modelSelect.options[modelSelect.selectedIndex]?.textContent || modelSelect.value;
+      prefillNote.textContent = (zh ? "已为您预选型号：" : "Pre-selected model: ") + selectedText;
+      prefillNote.hidden = false;
+    }
     let busy = false, started = false, lastReceived = "";
     const status = form.querySelector("[data-inquiry-status]");
     const fallback = form.querySelector("[data-email-fallback]");

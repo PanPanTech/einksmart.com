@@ -90,6 +90,16 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .inquiry-status { min-height: 24px; font-size: 15px; overflow-wrap: anywhere; }
 .inquiry-status[data-state="error"] { color: #a12a20; }
 .inquiry-status[data-state="success"] { color: #135437; }
+.form-head { margin-bottom: 18px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+.form-head-title { margin: 0; font-size: 16px; font-weight: 700; color: var(--ink); }
+.form-head-sub { margin: 5px 0 0; font-size: 14px; color: var(--muted); }
+.form-prefill-note { margin: 10px 0 0; display: inline-block; padding: 4px 10px; border-radius: 4px; background: #e0eee6; color: #124d36; font-size: 13px; font-weight: 650; }
+.form-optional { border: 1px dashed var(--line); border-radius: 6px; padding: 10px 14px; background: #fafbfa; }
+.form-optional summary { cursor: pointer; font-size: 14px; font-weight: 650; color: var(--teal-dark); }
+.form-optional-grid { margin-top: 14px; }
+.contact-quick-actions { margin: 18px 0 20px; }
+.contact-steps { margin: 0 0 22px; padding: 16px 18px 16px 20px; list-style: none; border-left: 3px solid var(--teal); background: #f6f8f7; display: grid; gap: 10px; font-size: 14px; color: var(--muted); }
+.contact-steps strong { color: var(--ink); }
 .form-grid input, .form-grid select, .form-grid textarea { min-width: 0; max-width: 100%; font: inherit; font-size: 16px; }
 .reading-width { max-width: 820px; }
 .reading-width h2 { margin-top: 28px; }
