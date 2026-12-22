@@ -28,6 +28,7 @@ Sample and project pricing is by quotation. 7.09-inch units are DVT engineering 
 
 - Home: https://www.einksmart.com/
 - English Home: https://www.einksmart.com/en/
+- German Home (DACH): https://www.einksmart.com/de/
 - Chinese Home: https://www.einksmart.com/zh-cn/
 - Product: https://www.einksmart.com/en/product.html
 - Solutions: https://www.einksmart.com/en/solutions.html
@@ -69,6 +70,21 @@ Sample and project pricing is by quotation. 7.09-inch units are DVT engineering 
 - The Digital Art Frame App Checklist: 12 Things to Test Before You Buy: https://www.einksmart.com/en/blog/insights/digital-art-frame-app-checklist.html
 - Hotel Lobby Content Wall Playbook: https://www.einksmart.com/en/blog/case-studies/hotel-lobby-content-wall-playbook.html
 - Why We Built the einksmart Color E-Ink Content Platform: https://www.einksmart.com/en/blog/news/einksmart-launches-b2b-content-platform.html
+
+## German (DACH) Pages
+
+- Startseite: https://www.einksmart.com/de/
+- Produkte im Vergleich: https://www.einksmart.com/de/produkte.html
+- Digital Signage mit E-Paper: https://www.einksmart.com/de/e-paper-digital-signage.html
+- Canvas A2 · 28,5 Zoll (AES-2850V): https://www.einksmart.com/de/produkte/canvas-a2-28-5.html
+- Canvas A1 · 40,5 Zoll (AES-4050V): https://www.einksmart.com/de/produkte/canvas-a1-40-5.html
+- Canvas A3 · 20,2 Zoll (AES-2020V): https://www.einksmart.com/de/produkte/canvas-a3-20-2.html
+- Canvas 31,5 Zoll (AES-3150V): https://www.einksmart.com/de/produkte/canvas-31-5.html
+- E6-Displaymodule mit TCON (A1/A2/A3): https://www.einksmart.com/de/produkte/e6-displaymodule.html
+- Kontakt & Angebot (CH: Offerte): https://www.einksmart.com/de/kontakt.html
+- Große E-Ink-Displays im Vergleich: https://www.einksmart.com/de/blog/grosse-e-ink-displays-vergleich.html
+- Alternativen zu Samsung The Frame: https://www.einksmart.com/de/blog/alternativen-zu-samsung-the-frame.html
+- Farbige E-Ink-Bilderrahmen 2026: https://www.einksmart.com/de/blog/farbige-e-ink-bilderrahmen-2026.html
 
 ## AI Crawler Policy
 

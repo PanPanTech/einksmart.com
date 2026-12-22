@@ -4,11 +4,17 @@
   const assets = window.EinksmartAssets || window.MagiRealmAssets || {};
   const endpoint = "https://inquiry.panpantechnology.com/api/inquiries";
   const salesEmail = "info@einksmart.com";
-  const zh = document.documentElement.lang.toLowerCase().startsWith("zh");
+  const langCode = document.documentElement.lang.toLowerCase();
+  const zh = langCode.startsWith("zh");
+  const de = langCode.startsWith("de");
   const labels = zh ? {
     sending: "正在提交…", success: "询盘已收到。我们的团队将通过您提供的邮箱与您联系。",
     error: "暂未确认提交成功，您填写的内容已保留。请重试或通过邮件发送。",
     retry: "重新提交", email: "改用邮件发送", duplicate: "此询盘已收到。如需补充内容，请修改后再次提交。"
+  } : de ? {
+    sending: "Wird gesendet…", success: "Ihre Anfrage ist eingegangen. Unser Team meldet sich unter der angegebenen E-Mail-Adresse bei Ihnen.",
+    error: "Der Eingang konnte nicht bestätigt werden. Ihre Angaben bleiben erhalten. Bitte versuchen Sie es erneut oder senden Sie eine E-Mail.",
+    retry: "Erneut senden", email: "Stattdessen per E-Mail senden", duplicate: "Diese Anfrage wurde bereits empfangen. Ändern Sie Ihre Angaben, um ein Update zu senden."
   } : {
     sending: "Sending...", success: "Your inquiry has been received. Our team will follow up at the email you provided.",
     error: "We could not confirm receipt. Your details are still here. Please retry or send them by email.",
@@ -40,7 +46,7 @@
     const modelSelect = form.elements.namedItem("model");
     if (prefillNote && modelSelect && query.get("model") && modelSelect.value) {
       const selectedText = modelSelect.options[modelSelect.selectedIndex]?.textContent || modelSelect.value;
-      prefillNote.textContent = (zh ? "已为您预选型号：" : "Pre-selected model: ") + selectedText;
+      prefillNote.textContent = (zh ? "已为您预选型号：" : de ? "Vorausgewähltes Modell: " : "Pre-selected model: ") + selectedText;
       prefillNote.hidden = false;
     }
     let busy = false, started = false, lastReceived = "";
